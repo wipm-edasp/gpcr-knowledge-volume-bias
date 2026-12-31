@@ -1,0 +1,215 @@
+{
+  "gene": "P2RY1",
+  "datasets": [
+    {
+      "dataset": "GSE81608",
+      "n_cells_total": 1600,
+      "n_cells_included_adult_nd_t2d": 1600,
+      "groups": {
+        "ND": {
+          "n_beta_cells": 207,
+          "n_donors": 12,
+          "beta_mean_cpm": 3.2967,
+          "beta_median_cpm": 0.0,
+          "beta_detection_rate": 0.1691,
+          "donor_beta_means": {
+            "Non T2D 1": 6.8852,
+            "Non T2D 10": 0.0618,
+            "Non T2D 11": 2.5425,
+            "Non T2D 12": 7.4107,
+            "Non T2D 2": 0.0,
+            "Non T2D 3": 0.0623,
+            "Non T2D 4": 3.1521,
+            "Non T2D 5": 0.9491,
+            "Non T2D 6": 4.2478,
+            "Non T2D 7": 0.0868,
+            "Non T2D 8": 4.218,
+            "Non T2D 9": 4.1813
+          }
+        },
+        "T2D": {
+          "n_beta_cells": 296,
+          "n_donors": 6,
+          "beta_mean_cpm": 3.9894,
+          "beta_median_cpm": 0.0,
+          "beta_detection_rate": 0.1824,
+          "donor_beta_means": {
+            "T2D 1": 2.1405,
+            "T2D 2": 1.2508,
+            "T2D 3": 8.2836,
+            "T2D 4": 4.7732,
+            "T2D 5": 1.0174,
+            "T2D 6": 2.3816
+          }
+        }
+      },
+      "beta_donor_comparison": {
+        "ND_mean_of_donor_means": 2.8165,
+        "T2D_mean_of_donor_means": 3.3078,
+        "log2FC_T2D_vs_ND_plus1": 0.1747,
+        "mannwhitney_p": 0.6164619694031459,
+        "note": "donor-level mean; small donor n, p descriptive only"
+      },
+      "cell_type_expression": {
+        "alpha": {
+          "n_cells": 946,
+          "mean_cpm": 0.0265,
+          "median_cpm": 0.0,
+          "detection_rate": 0.0095
+        },
+        "beta": {
+          "n_cells": 503,
+          "mean_cpm": 3.7044,
+          "median_cpm": 0.0,
+          "detection_rate": 0.1769
+        },
+        "delta": {
+          "n_cells": 58,
+          "mean_cpm": 5.2299,
+          "median_cpm": 0.0,
+          "detection_rate": 0.1552
+        },
+        "pp": {
+          "n_cells": 93,
+          "mean_cpm": 0.0,
+          "median_cpm": 0.0,
+          "detection_rate": 0.0
+        }
+      }
+    },
+    {
+      "dataset": "GSE86469",
+      "n_cells_total": 638,
+      "n_cells_included_adult_nd_t2d": 638,
+      "groups": {
+        "ND": {
+          "n_beta_cells": 168,
+          "n_donors": 5,
+          "beta_mean_cpm": 11.3808,
+          "beta_median_cpm": 0.0,
+          "beta_detection_rate": 0.1905,
+          "donor_beta_means": {
+            "ACCG268": 14.2614,
+            "ACEK420A": 1.2136,
+            "ACEL337": 9.4863,
+            "ACHY057": 5.0957,
+            "ACIB065": 18.0839
+          }
+        },
+        "T2D": {
+          "n_beta_cells": 96,
+          "n_donors": 3,
+          "beta_mean_cpm": 24.181,
+          "beta_median_cpm": 0.0,
+          "beta_detection_rate": 0.2812,
+          "donor_beta_means": {
+            "ACCR015A": 43.7926,
+            "ACIW009": 31.8011,
+            "ACJV399": 16.4427
+          }
+        }
+      },
+      "beta_donor_comparison": {
+        "ND_mean_of_donor_means": 9.6282,
+        "T2D_mean_of_donor_means": 30.6788,
+        "log2FC_T2D_vs_ND_plus1": 1.5756,
+        "mannwhitney_p": 0.07142857142857142,
+        "note": "donor-level mean; small donor n, p descriptive only"
+      },
+      "cell_type_expression": {
+        "alpha": {
+          "n_cells": 239,
+          "mean_cpm": 0.0,
+          "median_cpm": 0.0,
+          "detection_rate": 0.0
+        },
+        "beta": {
+          "n_cells": 264,
+          "mean_cpm": 16.0355,
+          "median_cpm": 0.0,
+          "detection_rate": 0.2235
+        },
+        "delta": {
+          "n_cells": 25,
+          "mean_cpm": 6.3325,
+          "median_cpm": 0.0,
+          "detection_rate": 0.28
+        },
+        "pp": {
+          "n_cells": 18,
+          "mean_cpm": 0.0,
+          "median_cpm": 0.0,
+          "detection_rate": 0.0
+        }
+      }
+    },
+    {
+      "dataset": "GSE83139",
+      "n_cells_total": 635,
+      "n_cells_included_adult_nd_t2d": 432,
+      "groups": {
+        "ND": {
+          "n_beta_cells": 48,
+          "n_donors": 3,
+          "beta_mean_cpm": 29.1353,
+          "beta_median_cpm": 0.202,
+          "beta_detection_rate": 1.0,
+          "donor_beta_means": {
+            "AAJF122": 0.1545,
+            "ABAF490": 46.4476,
+            "ACAP236": 0.2889
+          }
+        },
+        "T2D": {
+          "n_beta_cells": 38,
+          "n_donors": 2,
+          "beta_mean_cpm": 180.0505,
+          "beta_median_cpm": 0.2031,
+          "beta_detection_rate": 1.0,
+          "donor_beta_means": {
+            "HP-15041": 126.1849,
+            "HP-15085": 188.2119
+          }
+        }
+      },
+      "beta_donor_comparison": {
+        "ND_mean_of_donor_means": 15.6303,
+        "T2D_mean_of_donor_means": 157.1984,
+        "log2FC_T2D_vs_ND_plus1": 3.2498,
+        "mannwhitney_p": 0.2,
+        "note": "donor-level mean; small donor n, p descriptive only"
+      },
+      "cell_type_expression": {
+        "alpha": {
+          "n_cells": 179,
+          "mean_cpm": 0.4956,
+          "median_cpm": 0.1943,
+          "detection_rate": 1.0
+        },
+        "beta": {
+          "n_cells": 86,
+          "mean_cpm": 95.8187,
+          "median_cpm": 0.2022,
+          "detection_rate": 1.0
+        },
+        "delta": {
+          "n_cells": 8,
+          "mean_cpm": 80.4032,
+          "median_cpm": 0.2055,
+          "detection_rate": 1.0
+        },
+        "pp": {
+          "n_cells": 16,
+          "mean_cpm": 0.2177,
+          "median_cpm": 0.1943,
+          "detection_rate": 1.0
+        }
+      }
+    }
+  ],
+  "caveats": [
+    "Public datasets use different platforms/normalisation (RPKM, RSEM-CPM, CPM); compare within dataset only.",
+    "Donor numbers are small (GSE83139: 3 ND vs 2 T2D), so Mann-Whitney p-values are descriptive.",
+    "No disease/Genotype perturbation is performed; this is expression association, not functional validation."
+  ]
+}
